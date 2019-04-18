@@ -30,7 +30,7 @@ password: qwe123
 In order to the entando-core client to work properly, we have to add a `Service Account Role` to it. 
 
 1. Open the following page http://localhost:8081/auth/admin/master/console/#/realms/entando-development/clients/c7dea766-b622-41c8-b82e-c2860a745d35/service-account-roles
-2. Inside `Client Roles` select `realm-management` and then select the `realm-admin` and click `Add Selected` button
+2. Inside `Client Roles` select `realm-management` and then select the `realm-admin` and click `Add Selected` button. This role is required to enable `User Management` and `Group Management` on keycloak.
 
 
 ### Creating the first user
