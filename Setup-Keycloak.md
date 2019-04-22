@@ -22,7 +22,8 @@ password: qwe123
 ### Importing a realm
 
 1. Now you need to create a new Keycloak Realm. 
-2. Just navigate to http://localhost:8081/auth/admin/master/console/#/create/realm
+2. Just navigate to http://localhost:8081/auth/admin/master/console/#/create/realm (or click on the Master heading on the upper left and select "Add Realm")
+
 3. Select the `realm-export.json` located inside `keycloak` folder. It will create the realm and the `entando-core` client inside
 
 ### Configuring client Roles
