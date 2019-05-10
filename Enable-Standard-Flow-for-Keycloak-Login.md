@@ -5,7 +5,7 @@ In `web.xml` add the following tag
 ```xml
 <filter>
     <filter-name>keycloak</filter-name>
-    <filter-class>org.entando.entando.keycloak.filter.KeycloakFilter</filter-class>
+    <filter-class>org.springframework.web.filter.DelegatingFilterProxy</filter-class>
 </filter>
 ```
 
@@ -28,5 +28,6 @@ Then add keycloak `filter-mapping`
 <filter-mapping>
     <filter-name>keycloak</filter-name>
     <url-pattern>/do/login</url-pattern>
+    <url-pattern>/do/logout.action</url-pattern>
 </filter-mapping>
 ```
