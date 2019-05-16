@@ -1,5 +1,7 @@
 In order to enable the Keycloak Login page you have to make the following changes:
 
+## Entando
+
 In `web.xml` add the following tag
 
 ```xml
@@ -55,3 +57,19 @@ It should look something like this
     </param-value>
 </context-param>
 ```
+
+## Keycloak
+On Keycloak UI, navigate to the Client and Enable `Standard Flow Enabled`.
+
+Also, you'll need to configure a Valid Redirect URI. For example: `http://localhost:8080/*` on local env. This will allow the redirect from Keycloak back to the Entando Instance.
+
+Also, to avoid CORS problem, make sure to configure Web Origins. For example: `http://localhost:8080` on local env.
+
+### Enabling Entando Login Page
+You can set a custom login page per Client or for the entire Realm. 
+
+### Per client
+If you want to configure a different Login Theme per client, just navigate to the Client settings and select the `Login Theme`
+
+### For the Entire Realm
+Navigate to the Realm settings, then click on the `Themes` tab and select the `Login Theme`
