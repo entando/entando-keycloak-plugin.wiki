@@ -19,7 +19,7 @@ Then, on struts2 filter config, add `struts.action.excludePattern` param
      <filter-class>com.agiletec.apsadmin.system.dispatcher.StrutsPrepareAndExecuteFilter</filter-class>
 +     <init-param>
 +         <param-name>struts.action.excludePattern</param-name>
-+         <param-value>/login</param-value>
++         <param-value>/do/(login|logout)(\.action)?</param-value>
 +     </init-param>
  </filter>
 ```
