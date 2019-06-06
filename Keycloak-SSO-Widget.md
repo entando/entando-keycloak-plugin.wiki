@@ -1,4 +1,30 @@
-To create a SSO widget on Entando Instance to enable a button to login (redirecting to Keycloak login page) and keeping sessions across multiple instances, all you'll have to do is copy this FreeMarker template and adjust to your needs.
+To create a SSO widget on Entando Instance to enable a button to login (redirecting to Keycloak login page) and keeping sessions across multiple instances. You have to follow the instructions bellow.
+
+## Create a new Keycloak Client
+Since the entando-app client is confidential and cannot be used publicly, you will need a new client on the Keycloak realm. Your client should look like this.
+
+![Keycloak UI](https://github.com/entando/entando-keycloak-plugin/raw/master/docs/images/keycloak-public-client.png)
+
+## Configure the systemParams.properties
+Add the following line to you `systemParams.properties`
+
+```properties
+keycloak.publicClientId=${KEYCLOAK_PUBLIC_CLIENT_ID:entando-web}
+```
+
+
+## Adding custom resolver to config
+
+First of all you have to add the resolver to retrieve variables from Keycloak to the Widgets. On your `web.xml` in the `contextConfigLocation` just add the following line to the `<param-value>` tag
+
+```
+classpath*:spring/aps/managers/keycloakBaseManagersConfig.xml
+```
+
+## Creating the Widget Button
+
+Now you can copy this FreeMarker template and adjust to your needs.
+
 
 ```ftl
 <#assign wp=JspTaglibs["/aps-core"]>
