@@ -20,7 +20,7 @@ To create a SSO widget on Entando Instance to enable a button to login (redirect
         var keycloak = Keycloak({
           realm: '<@wp.info key="systemParam" paramName="keycloakRealm" />',
           url: '<@wp.info key="systemParam" paramName="keycloakAuthUrl" />',
-          clientId: '<@wp.info key="systemParam" paramName="keycloakPublicClient" />'
+          clientId: '<@wp.info key="systemParam" paramName="keycloakPublicClientId" />'
         });
         keycloak.init({ onLoad: 'check-sso' }).success(function (authenticated) {
           if (authenticated) {
