@@ -4,7 +4,7 @@ If we don't configure Keycloak properly we will face some errors in the applicat
 
 
 ## Entando App client is public
-In order to validade the token and to make some user operations. The client for Entando App (Backend) must be `confidential` and must have `Service Account Roles` enabled with the proper roles attached.
+In order to validade the token and to make some user operations, the client for Entando App (Backend) must be `confidential` and must have `Service Account Roles` enabled with the proper roles attached.
 
 ## Entando Public client is Confidential
 
