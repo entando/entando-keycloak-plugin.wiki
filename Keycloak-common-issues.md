@@ -17,3 +17,8 @@ In order to validade the token and to make some user operations, the client for 
 
 
 ## Entando App Client doesn't have roles to manage users
+In order to validade the token and to make some user operations, the client for Entando App (Backend) must be `confidential` and must have `Service Account Roles` enabled with the proper roles attached. At least the roles below must be attached to the client:
+
+* `realm-management`/`manage-users`
+* `realm-management`/`query-users`
+* `realm-management`/`view-users`
