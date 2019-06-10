@@ -2,7 +2,9 @@ In order to enable the Keycloak Login page you have to make the following change
 
 ## Entando
 
-In `web.xml` add the following tag
+In `web.xml` add the following tag, it must be the first `<filter>` tag. 
+
+**Make sure it is the first `filter` tag in the `web.xml` file otherwise there will be some errors in the application**
 
 ```xml
 <filter>
@@ -11,20 +13,9 @@ In `web.xml` add the following tag
 </filter>
 ```
 
-Then, on struts2 filter config, add `struts.action.excludePattern` param
+Then add keycloak `filter-mapping`, it must be the first `<filter-mapping>` tag in the `web.xml` file.
 
-```xml
- <filter>
-     <filter-name>struts2</filter-name>
-     <filter-class>com.agiletec.apsadmin.system.dispatcher.StrutsPrepareAndExecuteFilter</filter-class>
-+     <init-param>
-+         <param-name>struts.action.excludePattern</param-name>
-+         <param-value>/do/(login|logout)(\.action)?</param-value>
-+     </init-param>
- </filter>
-```
-
-Then add keycloak `filter-mapping`
+**Make sure it is the first `filter-mapping` tag in the `web.xml` file otherwise there will be some errors in the application**
 
 ```xml
 <filter-mapping>
