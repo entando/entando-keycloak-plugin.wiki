@@ -11,7 +11,7 @@ In order to validade the token and to make some user operations, the client for 
 
 
 ## Realm doesn't exist
-
+If you navigate to the login and see a Keycloak `NOT FOUND` page, probably you configured the realm name incorrectly. Please check the `systemParams.properties` if the realm match.
 
 ## Entando App Client doesn't exist
 
