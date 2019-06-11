@@ -8,9 +8,8 @@ You must make sure the credentials provided by the Keycloak's UI is matching wit
 ## Entando App client is public
 In order to validade the token and to make some user operations, the client for Entando App (Backend) must be `confidential` and must have `Service Account Roles` enabled with the proper roles attached.
 
-## Entando Public client is Confidential
-
-
+## Standard Flow disabled
+To Entando App be able to authenticate the user by redirecting him to the Keycloak UI (then get redirected back), you must enable the `Standard Flow` in the client details page `Standard Flow Enabled`
 
 ## Realm doesn't exist
 If you navigate to the login and see a Keycloak `NOT FOUND` page, probably you configured the realm name incorrectly. Please check the `systemParams.properties` if the realm match.
