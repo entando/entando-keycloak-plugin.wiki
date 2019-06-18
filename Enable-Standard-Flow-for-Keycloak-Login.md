@@ -26,29 +26,6 @@ Then add keycloak `filter-mapping`, it must be the first `<filter-mapping>` tag 
 </filter-mapping>
 ```
 
-On `<context-param>` with name `contextConfigLocation`, add this value at the bottom of `<param-value>`
-```
-classpath:spring/web/servlet-context-keycloak.xml
-```
-
-It should look something like this
-
-```xml
-<context-param>
-    <param-name>contextConfigLocation</param-name>
-    <param-value>
-        classpath:spring/propertyPlaceholder.xml
-        classpath:spring/restServerConfig.xml
-        classpath:spring/baseSystemConfig.xml
-        classpath*:spring/aps/**/**.xml
-        classpath*:spring/apsadmin/**/**.xml
-        classpath*:spring/plugins/**/aps/**/**.xml
-        classpath*:spring/plugins/**/apsadmin/**/**.xml
-        classpath:spring/web/servlet-context-keycloak.xml
-    </param-value>
-</context-param>
-```
-
 ## Keycloak
 On Keycloak UI, navigate to the Client and Enable `Standard Flow Enabled`.
 
