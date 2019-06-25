@@ -41,7 +41,7 @@ Now you can copy this FreeMarker template and adjust to your needs.
       </#if>
     </div>
 <#else>
-    <script src="https://cdn.jsdelivr.net/npm/keycloak-js@6.0.1/dist/keycloak.js"></script>
+    <script src="<@wp.info key="systemParam" paramName="keycloakAuthUrl" />/js/keycloak.js"></script>
     <script>
         var keycloak = Keycloak({
           realm: '<@wp.info key="systemParam" paramName="keycloakRealm" />',
