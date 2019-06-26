@@ -17,6 +17,15 @@ Then add keycloak `filter-mapping`, it must be the first `<filter-mapping>` tag 
 
 **Make sure it is the first `filter-mapping` tag in the `web.xml` file otherwise there will be some errors in the application**
 
+On `5.1.4` or later
+```xml
+<filter-mapping>
+    <filter-name>keycloakFilter</filter-name>
+    <url-pattern>/*</url-pattern>
+</filter-mapping>
+```
+
+On `5.1.3` or previous versions, please keep the filter-mapping below
 ```xml
 <filter-mapping>
     <filter-name>keycloakFilter</filter-name>
